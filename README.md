@@ -4,7 +4,7 @@ Reliability, observability and disaster recovery for large-scale SaaS platforms.
 
 12 years in production engineering, from low-level C/C++ on payment systems to a global SaaS platform: 6,000+ VMs across 10 datacenters, production on-call included.
 
-Europe (CET) · EU citizen · Open to international and remote roles
+Europe (CET) - EU citizen
 
 ### Impact
 
